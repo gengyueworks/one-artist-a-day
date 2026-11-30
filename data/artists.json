@@ -3483,18 +3483,66 @@
         "source": "《夏加尔：艺术与生活》"
       },
       "card_path": "artists/2026/11/2026-11-27-marc-chagall.md"
+    },
+    {
+      "date": "2026-11-30",
+      "column": "masters",
+      "slug": "paul-gauguin",
+      "name_zh": "高更",
+      "name_en": "Paul Gauguin",
+      "name_native": "",
+      "years": "1848–1903",
+      "birthplace": "法国 巴黎",
+      "country": "法国",
+      "country_code": "FR",
+      "era": "后印象派",
+      "movements": [
+        "后印象派",
+        "综合主义"
+      ],
+      "mediums": [
+        "油画",
+        "木刻",
+        "雕塑"
+      ],
+      "gender": "m",
+      "hero_image": "https://www.artic.edu/artworks/27943",
+      "hero_caption": "《神之日》，1894",
+      "image_license": "Public Domain",
+      "image_source": "Art Institute of Chicago",
+      "image_source_url": "https://www.artic.edu/artworks/27943",
+      "verified": false,
+      "one_liner": "他不仅是逃离现代文明的流浪者，更是将绘画从写实枷锁中彻底解放的装饰性先驱。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "法国 巴黎"
+      },
+      "key_work": {
+        "title": "神之日",
+        "year": "1894",
+        "collection": "芝加哥艺术博物馆",
+        "detail": "画面中央那个横跨水面的倒影，将原本应在水中的形象处理成了强烈的对比色块。注意左下角那个人物，他呈盘腿坐姿，身体的轮廓被粗重的深色线条勾勒，完全剥离了光影体积感。"
+      },
+      "fun_fact": "他在大溪地生活时，曾因为与殖民地行政官发生纠纷，被当地法院判处三个月监禁，理由是他拒绝服从当地的行政命令。",
+      "quote": {
+        "text": "色彩，这本身就是一种音乐，它比线条更能触及灵魂。",
+        "original": "La couleur, étant vibration, atteint ce qu'il y a de plus général dans la nature : sa force intérieure.",
+        "source": "写给莫里斯·德尼的信"
+      },
+      "card_path": "artists/2026/11/2026-11-30-paul-gauguin.md"
     }
   ],
   "statistics": {
-    "total_artists": 74,
+    "total_artists": 75,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 55,
+      "m": 56,
       "f": 14
     },
     "by_column": {
-      "masters": 13,
+      "masters": 14,
       "her": 14,
       "east": 9,
       "overlooked": 11,
@@ -3506,7 +3554,7 @@
       "NL": 7,
       "IT": 10,
       "JP": 1,
-      "FR": 15,
+      "FR": 16,
       "ES": 4,
       "CN": 8,
       "RO": 1,

@@ -92,7 +92,7 @@
         "name_en": "Paul Gauguin",
         "years": "1848-1903",
         "country": "法国",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "丢勒",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 86
+  "total_queued": 85
 }
