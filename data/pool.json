@@ -283,7 +283,7 @@
         "name_en": "Sonia Delaunay",
         "years": "1885-1979",
         "country": "法国",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "乔治亚·欧姬芙",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 85
+  "total_queued": 84
 }

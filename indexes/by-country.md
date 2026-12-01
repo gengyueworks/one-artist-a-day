@@ -49,6 +49,7 @@
 - [莫奈 Claude Monet](../artists/2026/11/2026-11-02-claude-monet.md) — 1840–1926, ♂, 印象派, 巨匠
 - [塞尚 Paul Cezanne](../artists/2026/11/2026-11-23-paul-cezanne.md) — 1839–1906, ♂, 后印象派, 巨匠
 - [高更 Paul Gauguin](../artists/2026/11/2026-11-30-paul-gauguin.md) — 1848–1903, ♂, 后印象派, 巨匠
+- [索尼娅·德劳内 Sonia Delaunay](../artists/2026/12/2026-12-01-sonia-delaunay.md) — 1885–1979, ♀, 现代主义, **她**
 
 ### 🇬🇧 英国 United Kingdom
 

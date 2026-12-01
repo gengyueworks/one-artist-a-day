@@ -3531,19 +3531,66 @@
         "source": "写给莫里斯·德尼的信"
       },
       "card_path": "artists/2026/11/2026-11-30-paul-gauguin.md"
+    },
+    {
+      "date": "2026-12-01",
+      "column": "her",
+      "slug": "sonia-delaunay",
+      "name_zh": "索尼娅·德劳内",
+      "name_en": "Sonia Delaunay",
+      "name_native": "Соня Делоне",
+      "years": "1885–1979",
+      "birthplace": "乌克兰 赫拉吉斯克",
+      "country": "法国",
+      "country_code": "FR",
+      "era": "现代主义",
+      "movements": [
+        "奥菲主义",
+        "抽象艺术"
+      ],
+      "mediums": [
+        "油画",
+        "纺织设计"
+      ],
+      "gender": "f",
+      "hero_image": "",
+      "hero_caption": "《普鲁斯特舞曲》，1937年",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c6W98z",
+      "verified": false,
+      "one_liner": "她将抽象色彩从画框中解放出来，直接缝进了现代生活的面料里。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "乌克兰 赫拉吉斯克"
+      },
+      "key_work": {
+        "title": "普鲁斯特舞曲",
+        "year": "1937",
+        "collection": "蓬皮杜艺术中心",
+        "detail": "画面中心那些交叠的同心圆，通过冷暖色的高频律动，产生出一种旋转的错觉。注意画面边缘的几何色块，它们不再作为装饰存在，而是像乐谱一样直接指挥着观者的视线节奏。"
+      },
+      "fun_fact": "她曾因为在第一次世界大战期间滞留西班牙，为了维持生计，在马德里开设了一家名为『索尼娅』的室内设计精品店，直接将抽象画印在了昂贵的织物上。",
+      "quote": {
+        "text": "色彩的运动就是生命的运动。",
+        "original": "Le mouvement de la couleur est le mouvement de la vie.",
+        "source": "《我们去往何方？》"
+      },
+      "card_path": "artists/2026/12/2026-12-01-sonia-delaunay.md"
     }
   ],
   "statistics": {
-    "total_artists": 75,
+    "total_artists": 76,
     "by_gender": {
       "male": 2,
       "female": 1,
       "m": 56,
-      "f": 14
+      "f": 15
     },
     "by_column": {
       "masters": 14,
-      "her": 14,
+      "her": 15,
       "east": 9,
       "overlooked": 11,
       "modern": 11,
@@ -3554,7 +3601,7 @@
       "NL": 7,
       "IT": 10,
       "JP": 1,
-      "FR": 16,
+      "FR": 17,
       "ES": 4,
       "CN": 8,
       "RO": 1,
