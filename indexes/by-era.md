@@ -44,6 +44,7 @@ _（待补充）_
 | 马远 Ma Yuan | 中国 | ♂ | 东方 | [→](../artists/2026/10/2026-10-07-ma-yuan.md) |
 | 赵孟頫 Zhao Mengfu | 中国 | ♂ | 东方 | [→](../artists/2026/11/2026-11-18-zhao-mengfu.md) |
 | 倪瓒 Ni Zan | 中国 | ♂ | 东方 | [→](../artists/2026/11/2026-11-25-ni-zan.md) |
+| 沈周 Shen Zhou | 中国 | ♂ | 东方 | [→](../artists/2026/12/2026-12-02-shen-zhou.md) |
 | 罗莎·博纳尔 Rosa Bonheur | 法国 | ♀ | **她** | [→](../artists/2026/09/2026-09-22-rosa-bonheur.md) |
 | 拉维尼娅·丰塔纳 Lavinia Fontana | 意大利 | ♀ | **她** | [→](../artists/2026/09/2026-09-01-lavinia-fontana.md) |
 | 朱迪思·莱斯特 Judith Leyster | 荷兰 | ♀ | **她** | [→](../artists/2026/08/2026-08-25-judith-leyster.md) |

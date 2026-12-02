@@ -3578,20 +3578,66 @@
         "source": "《我们去往何方？》"
       },
       "card_path": "artists/2026/12/2026-12-01-sonia-delaunay.md"
+    },
+    {
+      "date": "2026-12-02",
+      "column": "east",
+      "slug": "shen-zhou",
+      "name_zh": "沈周",
+      "name_en": "Shen Zhou",
+      "name_native": "沈周",
+      "years": "1427–1509",
+      "birthplace": "中国 苏州",
+      "country": "中国",
+      "country_code": "CN",
+      "era": "明代中期",
+      "movements": [
+        "吴门画派"
+      ],
+      "mediums": [
+        "水墨画",
+        "书法"
+      ],
+      "gender": "m",
+      "hero_image": "https://www.artic.edu/artworks/13455",
+      "hero_caption": "《溪云欲雨图》，1504年",
+      "image_license": "Public Domain",
+      "image_source": "Art Institute of Chicago",
+      "image_source_url": "https://www.artic.edu/artworks/13455",
+      "verified": false,
+      "one_liner": "他以平淡天真的笔墨，为江南文人确立了隐逸山水的美学范式。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "中国 苏州"
+      },
+      "key_work": {
+        "title": "溪云欲雨图",
+        "year": "1504",
+        "collection": "芝加哥艺术博物馆",
+        "detail": "关注画卷中央那几株随风摇曳的树木，笔触简练却极其精准地捕捉到了风雨欲来前的躁动。画面左侧大片的留白不仅是江水，更是为了营造出湿润的空气感，让整幅画在墨色浓淡间传达出那种阴郁而宁静的氛围。"
+      },
+      "fun_fact": "沈周极其孝顺，为了侍奉高龄母亲，他曾长期拒绝离开苏州城远行，这反而让他将全部精力投入到对家乡吴中景色的观察与描绘中。",
+      "quote": {
+        "text": "画法以意为主，意之所到，笔随之。",
+        "original": "",
+        "source": "《石田集》"
+      },
+      "card_path": "artists/2026/12/2026-12-02-shen-zhou.md"
     }
   ],
   "statistics": {
-    "total_artists": 76,
+    "total_artists": 77,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 56,
+      "m": 57,
       "f": 15
     },
     "by_column": {
       "masters": 14,
       "her": 15,
-      "east": 9,
+      "east": 10,
       "overlooked": 11,
       "modern": 11,
       "makers": 14,
@@ -3603,7 +3649,7 @@
       "JP": 1,
       "FR": 17,
       "ES": 4,
-      "CN": 8,
+      "CN": 9,
       "RO": 1,
       "RU": 5,
       "GB": 3,
