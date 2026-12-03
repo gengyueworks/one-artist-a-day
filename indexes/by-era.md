@@ -76,6 +76,7 @@ _（待补充）_
 | 梵高 Vincent van Gogh | 荷兰 | ♂ | 巨匠 | [→](../artists/2026/11/2026-11-09-vincent-van-gogh.md) |
 | 塞尚 Paul Cezanne | 法国 | ♂ | 巨匠 | [→](../artists/2026/11/2026-11-23-paul-cezanne.md) |
 | 高更 Paul Gauguin | 法国 | ♂ | 巨匠 | [→](../artists/2026/11/2026-11-30-paul-gauguin.md) |
+| 安德斯·佐恩 Anders Zorn | 瑞典 | ♂ | 遗珠 | [→](../artists/2026/12/2026-12-03-anders-zorn.md) |
 | 苏珊娜·瓦拉东 Suzanne Valadon | 法国 | ♀ | **她** | [→](../artists/2026/10/2026-10-27-suzanne-valadon.md) |
 | 玛丽·卡萨特 Mary Cassatt | 美国 | ♀ | **她** | [→](../artists/2026/10/2026-10-06-mary-cassatt.md) |
 | 贝尔特·莫里索 Berthe Morisot | 法国 | ♀ | **她** | [→](../artists/2026/09/2026-09-29-berthe-morisot.md) |

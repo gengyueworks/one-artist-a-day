@@ -3624,21 +3624,69 @@
         "source": "《石田集》"
       },
       "card_path": "artists/2026/12/2026-12-02-shen-zhou.md"
+    },
+    {
+      "date": "2026-12-03",
+      "column": "overlooked",
+      "slug": "anders-zorn",
+      "name_zh": "安德斯·佐恩",
+      "name_en": "Anders Zorn",
+      "name_native": "",
+      "years": "1860–1920",
+      "birthplace": "瑞典 穆拉",
+      "country": "瑞典",
+      "country_code": "SE",
+      "era": "印象派 / 写实主义",
+      "movements": [
+        "写实主义",
+        "印象派"
+      ],
+      "mediums": [
+        "油画",
+        "水彩",
+        "蚀刻版画"
+      ],
+      "gender": "m",
+      "hero_image": "https://www.artic.edu/artworks/81576",
+      "hero_caption": "《波特·帕尔默夫人》，1893",
+      "image_license": "Public Domain",
+      "image_source": "Art Institute of Chicago",
+      "image_source_url": "https://www.artic.edu/artworks/81576",
+      "verified": false,
+      "one_liner": "他是十九世纪末最顶尖的肖像画大师，却因为坚持写实风格而错过了现代主义的列车。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "瑞典 穆拉"
+      },
+      "key_work": {
+        "title": "波特·帕尔默夫人",
+        "year": "1893",
+        "collection": "芝加哥艺术博物馆",
+        "detail": "画面右侧那条黑色的丝绒长裙占据了巨大空间，佐恩仅用极少的笔触就表现出丝绸的质感。夫人右手轻搭在椅背上，指尖那一点微弱的高光，精准捕捉了光线在皮肤上的反光。"
+      },
+      "fun_fact": "佐恩的调色盘极其精简，他仅使用白、黄赭、朱砂和象牙黑四种颜色，就能调配出近乎万能的肤色与质感。",
+      "quote": {
+        "text": "画画不是为了模仿自然，而是为了表现你所感受到的自然。",
+        "original": "Art is not a copy of nature, but the expression of what one feels about it.",
+        "source": "佐恩书信集"
+      },
+      "card_path": "artists/2026/12/2026-12-03-anders-zorn.md"
     }
   ],
   "statistics": {
-    "total_artists": 77,
+    "total_artists": 78,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 57,
+      "m": 58,
       "f": 15
     },
     "by_column": {
       "masters": 14,
       "her": 15,
       "east": 10,
-      "overlooked": 11,
+      "overlooked": 12,
       "modern": 11,
       "makers": 14,
       "wildcard": 0
@@ -3660,7 +3708,7 @@
       "AT": 2,
       "DE": 2,
       "BE": 2,
-      "SE": 1,
+      "SE": 2,
       "FI": 1
     },
     "artists": 7

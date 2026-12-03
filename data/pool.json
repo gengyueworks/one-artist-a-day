@@ -644,7 +644,7 @@
         "name_en": "Anders Zorn",
         "years": "1860-1920",
         "country": "瑞典",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "约阿基姆·斯科夫加德",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 83
+  "total_queued": 82
 }
