@@ -828,7 +828,7 @@
         "name_en": "Amedeo Modigliani",
         "years": "1884-1920",
         "country": "意大利",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "达利",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 82
+  "total_queued": 81
 }

@@ -3672,14 +3672,61 @@
         "source": "佐恩书信集"
       },
       "card_path": "artists/2026/12/2026-12-03-anders-zorn.md"
+    },
+    {
+      "date": "2026-12-04",
+      "column": "modern",
+      "slug": "amedeo-modigliani",
+      "name_zh": "莫迪利亚尼",
+      "name_en": "Amedeo Modigliani",
+      "name_native": "Amedeo Clemente Modigliani",
+      "years": "1884–1920",
+      "birthplace": "意大利 里窝那",
+      "country": "意大利",
+      "country_code": "IT",
+      "era": "现代主义",
+      "movements": [
+        "表现主义",
+        "巴黎画派"
+      ],
+      "mediums": [
+        "油画",
+        "雕塑"
+      ],
+      "gender": "m",
+      "hero_image": "https://www.artic.edu/artworks/27987",
+      "hero_caption": "《雅克与贝尔特·利普希茨夫妇》，1916",
+      "image_license": "Public Domain",
+      "image_source": "Art Institute of Chicago",
+      "image_source_url": "https://www.artic.edu/artworks/27987",
+      "verified": false,
+      "one_liner": "他用拉长的颈项与空洞的杏仁眼，把巴黎画派的忧郁刻进了肖像画里。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "意大利 里窝那"
+      },
+      "key_work": {
+        "title": "雅克与贝尔特·利普希茨夫妇",
+        "year": "1916",
+        "collection": "芝加哥艺术博物馆",
+        "detail": "观察左侧雅克那双细长如缝的眼睛，它们完全没有瞳孔，传达出一种疏离感。画面的色彩被严格控制在褐色与赭石色调中，这种近乎单色的处理让人物那极度拉长的颈部线条显得更加突出。"
+      },
+      "fun_fact": "莫迪利亚尼在巴黎生活期间常去卢浮宫临摹，他曾说自己更喜欢在雕塑中寻找灵感，这也解释了为何他画中的人物总是带着一种石头般的沉稳质感。",
+      "quote": {
+        "text": "我要画出人的本质，而非外表。",
+        "original": "I want to paint the essence of a person, not their appearance.",
+        "source": "转引自其传记《莫迪利亚尼：一个被诅咒的画家》"
+      },
+      "card_path": "artists/2026/12/2026-12-04-amedeo-modigliani.md"
     }
   ],
   "statistics": {
-    "total_artists": 78,
+    "total_artists": 79,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 58,
+      "m": 59,
       "f": 15
     },
     "by_column": {
@@ -3687,13 +3734,13 @@
       "her": 15,
       "east": 10,
       "overlooked": 12,
-      "modern": 11,
+      "modern": 12,
       "makers": 14,
       "wildcard": 0
     },
     "by_country": {
       "NL": 7,
-      "IT": 10,
+      "IT": 11,
       "JP": 1,
       "FR": 17,
       "ES": 4,
