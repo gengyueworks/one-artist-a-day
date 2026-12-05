@@ -114,6 +114,7 @@ _（待补充）_
 | 伊萨克·列维坦 Isaac Levitan | 俄罗斯 | ♂ | 遗珠 | [→](../artists/2026/11/2026-11-26-isaac-levitan.md) |
 | 夏加尔 Marc Chagall | 俄罗斯 | ♂ | 现代 | [→](../artists/2026/11/2026-11-27-marc-chagall.md) |
 | 莫迪利亚尼 Amedeo Modigliani | 意大利 | ♂ | 现代 | [→](../artists/2026/12/2026-12-04-amedeo-modigliani.md) |
+| 路易斯·康 Louis Kahn | 美国 | ♂ | 匠人 | [→](../artists/2026/12/2026-12-05-louis-kahn.md) |
 | 索尼娅·德劳内 Sonia Delaunay | 法国 | ♀ | **她** | [→](../artists/2026/12/2026-12-01-sonia-delaunay.md) |
 | 希尔玛·阿夫·克林特 Hilma af Klint | 瑞典 | ♀ | **她** | [→](../artists/2026/11/2026-11-10-hilma-af-klint.md) |
 | 珂勒惠支 Kathe Kollwitz | 德国 | ♀ | **她** | [→](../artists/2026/11/2026-11-03-kathe-kollwitz.md) |

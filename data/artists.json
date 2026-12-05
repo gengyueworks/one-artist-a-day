@@ -3719,14 +3719,61 @@
         "source": "转引自其传记《莫迪利亚尼：一个被诅咒的画家》"
       },
       "card_path": "artists/2026/12/2026-12-04-amedeo-modigliani.md"
+    },
+    {
+      "date": "2026-12-05",
+      "column": "makers",
+      "slug": "louis-kahn",
+      "name_zh": "路易斯·康",
+      "name_en": "Louis Kahn",
+      "name_native": "",
+      "years": "1901–1974",
+      "birthplace": "爱沙尼亚 萨雷马岛",
+      "country": "美国",
+      "country_code": "US",
+      "era": "现代主义建筑",
+      "movements": [
+        "粗野主义",
+        "纪念性建筑"
+      ],
+      "mediums": [
+        "建筑设计",
+        "素描"
+      ],
+      "gender": "m",
+      "hero_image": "",
+      "hero_caption": "《萨尔克生物研究所》，1965",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://www.salk.edu/about/history-of-salk/architecture/",
+      "verified": false,
+      "one_liner": "他赋予混凝土以灵魂，将建筑从单纯的居住机器提升为光影的沉思场所。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "爱沙尼亚 萨雷马岛"
+      },
+      "key_work": {
+        "title": "萨尔克生物研究所",
+        "year": "1965",
+        "collection": "加利福尼亚州 拉霍亚",
+        "detail": "看向两排建筑之间那条狭长的中庭，地面铺设的石材缝隙精准对准了远方的太平洋地平线。观察建筑侧面那些巨大的柚木窗板，它们在混凝土的粗糙肌理中嵌入了温暖的自然触感，与冷峻的几何构架形成对照。"
+      },
+      "fun_fact": "康在童年时期曾因火灾导致面部严重烧伤，这留下了他终身的伤疤，但他从未试图遮掩，这或许影响了他后期对建筑材料真实性与原始生命力的执着。",
+      "quote": {
+        "text": "设计，就是触碰本质。",
+        "original": "Design is the touch of the essential.",
+        "source": "路易斯·康演讲录"
+      },
+      "card_path": "artists/2026/12/2026-12-05-louis-kahn.md"
     }
   ],
   "statistics": {
-    "total_artists": 79,
+    "total_artists": 80,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 59,
+      "m": 60,
       "f": 15
     },
     "by_column": {
@@ -3735,7 +3782,7 @@
       "east": 10,
       "overlooked": 12,
       "modern": 12,
-      "makers": 14,
+      "makers": 15,
       "wildcard": 0
     },
     "by_country": {
@@ -3749,7 +3796,7 @@
       "RU": 5,
       "GB": 3,
       "CH": 4,
-      "US": 4,
+      "US": 5,
       "NO": 1,
       "DK": 1,
       "AT": 2,

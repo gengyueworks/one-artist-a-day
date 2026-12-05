@@ -1026,7 +1026,7 @@
         "name_en": "Louis Kahn",
         "years": "1901-1974",
         "country": "美国",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "卡洛·斯卡帕",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 81
+  "total_queued": 80
 }
