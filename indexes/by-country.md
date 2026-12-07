@@ -62,6 +62,7 @@
 
 - [珂勒惠支 Kathe Kollwitz](../artists/2026/11/2026-11-03-kathe-kollwitz.md) — 1867–1945, ♀, 表现主义, **她**
 - [密斯·凡·德·罗 Ludwig Mies van der Rohe](../artists/2026/11/2026-11-07-mies-van-der-rohe.md) — 1886–1969, ♂, 现代主义, 匠人
+- [阿尔布雷希特·丢勒 Albrecht Durer](../artists/2026/12/2026-12-07-albrecht-durer.md) — 1471–1528, ♂, 北方文艺复兴, 巨匠
 
 ### 🇪🇸 西班牙 Spain
 

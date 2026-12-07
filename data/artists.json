@@ -3766,18 +3766,65 @@
         "source": "路易斯·康演讲录"
       },
       "card_path": "artists/2026/12/2026-12-05-louis-kahn.md"
+    },
+    {
+      "date": "2026-12-07",
+      "column": "masters",
+      "slug": "albrecht-durer",
+      "name_zh": "阿尔布雷希特·丢勒",
+      "name_en": "Albrecht Durer",
+      "name_native": "",
+      "years": "1471–1528",
+      "birthplace": "德国 纽伦堡",
+      "country": "德国",
+      "country_code": "DE",
+      "era": "北方文艺复兴",
+      "movements": [
+        "北方文艺复兴"
+      ],
+      "mediums": [
+        "版画",
+        "油画",
+        "素描"
+      ],
+      "gender": "m",
+      "hero_image": "",
+      "hero_caption": "《自画像》，1500年",
+      "image_license": "Public Domain",
+      "image_source": "Alte Pinakothek",
+      "image_source_url": "https://www.pinakothek.de/en/art/albrecht-duerer/self-portrait-at-twenty-eight-with-fur-trimmed-robe",
+      "verified": false,
+      "one_liner": "他把版画从廉价的印刷品提升为能与油画平起平坐的艺术载体。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "德国 纽伦堡"
+      },
+      "key_work": {
+        "title": "自画像",
+        "year": "1500年",
+        "collection": "慕尼黑老绘画陈列馆",
+        "detail": "画面中央的丢勒以基督式的正面姿态示人，右手正抚摸着皮草领口。仔细看他那双眼睛，瞳孔中反射着窗户的微光，这种对光线细节的捕捉让人物看起来就像要从深色的背景中走出来。"
+      },
+      "fun_fact": "丢勒在1520年出访尼德兰期间，随身携带了大量版画作为礼物或商品，他详细记录了每一笔交易，甚至包括为了换取一只死去的鲸鱼头骨而付出的画作成本。",
+      "quote": {
+        "text": "艺术家不应仅仅依靠双手，更应依靠头脑去作画。",
+        "original": "Ein guter Maler ist innerlich voller Figuren.",
+        "source": "《丢勒文集》"
+      },
+      "card_path": "artists/2026/12/2026-12-07-albrecht-durer.md"
     }
   ],
   "statistics": {
-    "total_artists": 80,
+    "total_artists": 81,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 60,
+      "m": 61,
       "f": 15
     },
     "by_column": {
-      "masters": 14,
+      "masters": 15,
       "her": 15,
       "east": 10,
       "overlooked": 12,
@@ -3800,7 +3847,7 @@
       "NO": 1,
       "DK": 1,
       "AT": 2,
-      "DE": 2,
+      "DE": 3,
       "BE": 2,
       "SE": 2,
       "FI": 1

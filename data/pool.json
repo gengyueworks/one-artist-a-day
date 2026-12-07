@@ -99,7 +99,7 @@
         "name_en": "Albrecht Durer",
         "years": "1471-1528",
         "country": "德国",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "波提切利",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 80
+  "total_queued": 79
 }

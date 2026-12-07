@@ -13,6 +13,7 @@
 | 2026-12-03 | 🔦 遗珠 Overlooked | [安德斯·佐恩](2026/12/2026-12-03-anders-zorn.md) | `2026-12-03-anders-zorn.md` |
 | 2026-12-04 | 🖥️ 现代 Modern | [莫迪利亚尼](2026/12/2026-12-04-amedeo-modigliani.md) | `2026-12-04-amedeo-modigliani.md` |
 | 2026-12-05 | 🛠️ 匠人 Makers | [路易斯·康](2026/12/2026-12-05-louis-kahn.md) | `2026-12-05-louis-kahn.md` |
+| 2026-12-07 | 🎩 巨匠 Masters | [阿尔布雷希特·丢勒](2026/12/2026-12-07-albrecht-durer.md) | `2026-12-07-albrecht-durer.md` |
 
 ### 11 月
 
