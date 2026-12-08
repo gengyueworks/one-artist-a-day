@@ -146,6 +146,7 @@ _（待补充：郑敾、金弘道等）_
 - [玛丽·卡萨特 Mary Cassatt](../artists/2026/10/2026-10-06-mary-cassatt.md) — 1844–1926, ♀, 印象派, **她**
 - [弗兰克·劳埃德·赖特 Frank Lloyd Wright](../artists/2026/10/2026-10-31-frank-lloyd-wright.md) — 1867–1959, ♂, 现代主义, 匠人
 - [路易斯·康 Louis Kahn](../artists/2026/12/2026-12-05-louis-kahn.md) — 1901–1974, ♂, 现代主义建筑, 匠人
+- [乔治亚·欧姬芙 Georgia O'Keeffe](../artists/2026/12/2026-12-08-georgia-okeeffe.md) — 1887–1986, ♀, 现代主义, **她**
 
 ### 🇲🇽 墨西哥 Mexico
 

@@ -3813,19 +3813,67 @@
         "source": "《丢勒文集》"
       },
       "card_path": "artists/2026/12/2026-12-07-albrecht-durer.md"
+    },
+    {
+      "date": "2026-12-08",
+      "column": "her",
+      "slug": "georgia-okeeffe",
+      "name_zh": "乔治亚·欧姬芙",
+      "name_en": "Georgia O'Keeffe",
+      "name_native": "",
+      "years": "1887–1986",
+      "birthplace": "美国 威斯康星州",
+      "country": "美国",
+      "country_code": "US",
+      "era": "现代主义",
+      "movements": [
+        "美国现代主义",
+        "精准主义"
+      ],
+      "mediums": [
+        "油画",
+        "水彩",
+        "素描"
+      ],
+      "gender": "f",
+      "hero_image": "",
+      "hero_caption": "《黑鸢尾花》，1926",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://www.okeeffemuseum.org/",
+      "verified": false,
+      "one_liner": "她把花朵画得比建筑更宏大，用极度放大的视角重构了自然的视觉秩序。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "美国 威斯康星州"
+      },
+      "key_work": {
+        "title": "黑鸢尾花",
+        "year": "1926",
+        "collection": "大都会艺术博物馆",
+        "detail": "画面中心的花瓣边缘呈现出细腻的丝绒质感，深浅不一的紫色向花芯处浓缩。视线不要停留在花朵的完整轮廓，而是观察花瓣重叠处那种深不见底的褶皱，这让花朵看起来像是一个充满张力的生命体。"
+      },
+      "fun_fact": "她搬到新墨西哥州后，曾花费数年时间反复绘制一块名为『幽灵牧场』的荒凉岩石，直到她觉得画面的色彩完全捕捉到了当地那种干裂空气的温度。",
+      "quote": {
+        "text": "人们常说我也许能画出花朵，但没有人真正看过一朵花。它太小了，看清楚它需要时间，而我没有时间，所以我决定把它画得很大。",
+        "original": "Nobody sees a flower—really—it is so small it takes time—we haven't time—and to see takes time, like to have a friend takes time.",
+        "source": "1939年个展序言"
+      },
+      "card_path": "artists/2026/12/2026-12-08-georgia-okeeffe.md"
     }
   ],
   "statistics": {
-    "total_artists": 81,
+    "total_artists": 82,
     "by_gender": {
       "male": 2,
       "female": 1,
       "m": 61,
-      "f": 15
+      "f": 16
     },
     "by_column": {
       "masters": 15,
-      "her": 15,
+      "her": 16,
       "east": 10,
       "overlooked": 12,
       "modern": 12,
@@ -3843,7 +3891,7 @@
       "RU": 5,
       "GB": 3,
       "CH": 4,
-      "US": 5,
+      "US": 6,
       "NO": 1,
       "DK": 1,
       "AT": 2,

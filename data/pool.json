@@ -290,7 +290,7 @@
         "name_en": "Georgia O'Keeffe",
         "years": "1887-1986",
         "country": "美国",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "塔玛拉·德·蓝碧嘉",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 79
+  "total_queued": 78
 }
