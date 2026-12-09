@@ -439,7 +439,7 @@
         "name_en": "Wen Zhengming",
         "years": "1470-1559",
         "country": "中国",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "唐寅",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 78
+  "total_queued": 77
 }

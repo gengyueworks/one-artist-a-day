@@ -3861,20 +3861,66 @@
         "source": "1939年个展序言"
       },
       "card_path": "artists/2026/12/2026-12-08-georgia-okeeffe.md"
+    },
+    {
+      "date": "2026-12-09",
+      "column": "east",
+      "slug": "wen-zhengming",
+      "name_zh": "文徵明",
+      "name_en": "Wen Zhengming",
+      "name_native": "文徵明",
+      "years": "1470–1559",
+      "birthplace": "中国 苏州",
+      "country": "中国",
+      "country_code": "CN",
+      "era": "明朝",
+      "movements": [
+        "吴门画派"
+      ],
+      "mediums": [
+        "水墨纸本",
+        "书法"
+      ],
+      "gender": "m",
+      "hero_image": "https://www.artic.edu/artworks/62536",
+      "hero_caption": "《秋山图》，16世纪初",
+      "image_license": "Public Domain",
+      "image_source": "Art Institute of Chicago",
+      "image_source_url": "https://www.artic.edu/artworks/62536",
+      "verified": false,
+      "one_liner": "他将文人的书卷气息注入笔墨，让苏州的山水成为一种可居可游的道德景观。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "中国 苏州"
+      },
+      "key_work": {
+        "title": "秋山图",
+        "year": "16世纪初",
+        "collection": "芝加哥艺术博物馆",
+        "detail": "关注画面左侧山石的勾勒，笔触干练且带有极强的书法韵律。画面上方的留白处，不仅是天空，更是营造出一种幽静深远的意境，引导视线在山峦间流动。"
+      },
+      "fun_fact": "文徵明早年因为口吃且反应迟钝，在私塾读书时常被老师责骂，直到晚年才以精湛的书法和绘画名满天下，被誉为“四绝”全才。",
+      "quote": {
+        "text": "人品不高，用墨无法。",
+        "original": "",
+        "source": "明·文徵明《跋文待诏题画》"
+      },
+      "card_path": "artists/2026/12/2026-12-09-wen-zhengming.md"
     }
   ],
   "statistics": {
-    "total_artists": 82,
+    "total_artists": 83,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 61,
+      "m": 62,
       "f": 16
     },
     "by_column": {
       "masters": 15,
       "her": 16,
-      "east": 10,
+      "east": 11,
       "overlooked": 12,
       "modern": 12,
       "makers": 15,
@@ -3886,7 +3932,7 @@
       "JP": 1,
       "FR": 17,
       "ES": 4,
-      "CN": 9,
+      "CN": 10,
       "RO": 1,
       "RU": 5,
       "GB": 3,

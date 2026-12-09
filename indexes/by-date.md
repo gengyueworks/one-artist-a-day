@@ -15,6 +15,7 @@
 | 2026-12-05 | 🛠️ 匠人 Makers | [路易斯·康](2026/12/2026-12-05-louis-kahn.md) | `2026-12-05-louis-kahn.md` |
 | 2026-12-07 | 🎩 巨匠 Masters | [阿尔布雷希特·丢勒](2026/12/2026-12-07-albrecht-durer.md) | `2026-12-07-albrecht-durer.md` |
 | 2026-12-08 | 👑 她 Her | [乔治亚·欧姬芙](2026/12/2026-12-08-georgia-okeeffe.md) | `2026-12-08-georgia-okeeffe.md` |
+| 2026-12-09 | 🌊 东方 East | [文徵明](2026/12/2026-12-09-wen-zhengming.md) | `2026-12-09-wen-zhengming.md` |
 
 ### 11 月
 
