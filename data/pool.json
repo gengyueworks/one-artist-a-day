@@ -651,7 +651,7 @@
         "name_en": "Joakim Skovgaard",
         "years": "1856-1933",
         "country": "丹麦",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "约翰·辛格·萨金特",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 77
+  "total_queued": 76
 }

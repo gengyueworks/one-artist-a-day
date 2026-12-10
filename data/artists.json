@@ -3907,21 +3907,68 @@
         "source": "明·文徵明《跋文待诏题画》"
       },
       "card_path": "artists/2026/12/2026-12-09-wen-zhengming.md"
+    },
+    {
+      "date": "2026-12-10",
+      "column": "overlooked",
+      "slug": "joakim-skovgaard",
+      "name_zh": "约阿基姆·斯科夫加德",
+      "name_en": "Joakim Skovgaard",
+      "name_native": "",
+      "years": "1856–1933",
+      "birthplace": "丹麦 哥本哈根",
+      "country": "丹麦",
+      "country_code": "DK",
+      "era": "象征主义 / 丹麦黄金时代末期",
+      "movements": [
+        "象征主义",
+        "浪漫主义"
+      ],
+      "mediums": [
+        "壁画",
+        "油画"
+      ],
+      "gender": "m",
+      "hero_image": "",
+      "hero_caption": "《维堡大教堂壁画》，1901–1913",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://en.wikipedia.org/wiki/Joakim_Skovgaard",
+      "verified": false,
+      "one_liner": "他将中世纪的神秘感与丹麦乡野的质朴结合，却因沉迷于宗教壁画创作而错失了现代主义的聚光灯。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "丹麦 哥本哈根"
+      },
+      "key_work": {
+        "title": "维堡大教堂壁画",
+        "year": "1901–1913",
+        "collection": "维堡大教堂",
+        "detail": "看向穹顶中央的基督像，那一抹蓝色的晕染并非传统的写实手法，而是带有明显的浮雕感。画面边缘的植物纹样与人物线条交织，你可以清晰地观察到他如何将拜占庭的严谨构图与丹麦土地的粗粝感融合。"
+      },
+      "fun_fact": "",
+      "quote": {
+        "text": "",
+        "original": "",
+        "source": ""
+      },
+      "card_path": "artists/2026/12/2026-12-10-joakim-skovgaard.md"
     }
   ],
   "statistics": {
-    "total_artists": 83,
+    "total_artists": 84,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 62,
+      "m": 63,
       "f": 16
     },
     "by_column": {
       "masters": 15,
       "her": 16,
       "east": 11,
-      "overlooked": 12,
+      "overlooked": 13,
       "modern": 12,
       "makers": 15,
       "wildcard": 0
@@ -3939,7 +3986,7 @@
       "CH": 4,
       "US": 6,
       "NO": 1,
-      "DK": 1,
+      "DK": 2,
       "AT": 2,
       "DE": 3,
       "BE": 2,
