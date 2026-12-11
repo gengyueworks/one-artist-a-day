@@ -3954,14 +3954,61 @@
         "source": ""
       },
       "card_path": "artists/2026/12/2026-12-10-joakim-skovgaard.md"
+    },
+    {
+      "date": "2026-12-11",
+      "column": "modern",
+      "slug": "salvador-dali",
+      "name_zh": "萨尔瓦多·达利",
+      "name_en": "Salvador Dali",
+      "name_native": "Salvador Domingo Felipe Jacinto Dalí i Domènech",
+      "years": "1904–1989",
+      "birthplace": "西班牙 菲格拉斯",
+      "country": "西班牙",
+      "country_code": "ES",
+      "era": "超现实主义",
+      "movements": [
+        "超现实主义"
+      ],
+      "mediums": [
+        "油画",
+        "装置",
+        "电影"
+      ],
+      "gender": "m",
+      "hero_image": "",
+      "hero_caption": "《记忆的永恒》，1931",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://www.moma.org/collection/works/79018",
+      "verified": false,
+      "one_liner": "他把梦境里的逻辑强行塞进画布，让清醒的世界变得支离破碎。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "西班牙 菲格拉斯"
+      },
+      "key_work": {
+        "title": "记忆的永恒",
+        "year": "1931",
+        "collection": "纽约现代艺术博物馆",
+        "detail": "画面正中央那个像怪物一样的白色物体，其实是他自画像的抽象变形。左下方那块橙色的怀表上爬满了蚂蚁，象征着腐烂与时间的流逝。"
+      },
+      "fun_fact": "达利为了保持创作时的幻觉状态，曾发明过一套法子：手握一把钥匙在椅子上打盹，钥匙掉落撞击金属盘发出的响声会让他瞬间惊醒，从而捕捉到刚从梦中带出的意象。",
+      "quote": {
+        "text": "我与疯子唯一的区别，就是我没有疯。",
+        "original": "La seule différence entre un fou et moi, c'est que je ne suis pas fou.",
+        "source": "《达利自传》"
+      },
+      "card_path": "artists/2026/12/2026-12-11-salvador-dali.md"
     }
   ],
   "statistics": {
-    "total_artists": 84,
+    "total_artists": 85,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 63,
+      "m": 64,
       "f": 16
     },
     "by_column": {
@@ -3969,7 +4016,7 @@
       "her": 16,
       "east": 11,
       "overlooked": 13,
-      "modern": 12,
+      "modern": 13,
       "makers": 15,
       "wildcard": 0
     },
@@ -3978,7 +4025,7 @@
       "IT": 11,
       "JP": 1,
       "FR": 17,
-      "ES": 4,
+      "ES": 5,
       "CN": 10,
       "RO": 1,
       "RU": 5,

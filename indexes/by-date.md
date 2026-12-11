@@ -17,6 +17,7 @@
 | 2026-12-08 | 👑 她 Her | [乔治亚·欧姬芙](2026/12/2026-12-08-georgia-okeeffe.md) | `2026-12-08-georgia-okeeffe.md` |
 | 2026-12-09 | 🌊 东方 East | [文徵明](2026/12/2026-12-09-wen-zhengming.md) | `2026-12-09-wen-zhengming.md` |
 | 2026-12-10 | 🔦 遗珠 Overlooked | [约阿基姆·斯科夫加德](2026/12/2026-12-10-joakim-skovgaard.md) | `2026-12-10-joakim-skovgaard.md` |
+| 2026-12-11 | 🖥️ 现代 Modern | [萨尔瓦多·达利](2026/12/2026-12-11-salvador-dali.md) | `2026-12-11-salvador-dali.md` |
 
 ### 11 月
 

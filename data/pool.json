@@ -835,7 +835,7 @@
         "name_en": "Salvador Dali",
         "years": "1904-1989",
         "country": "西班牙",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "马格利特",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 76
+  "total_queued": 75
 }

@@ -70,6 +70,7 @@
 - [委拉斯开兹 Diego Velázquez](../artists/2026/09/2026-09-28-diego-velazquez.md) — 1599–1660, ♂, 巴洛克, 巨匠
 - [戈雅 Francisco Goya](../artists/2026/10/2026-10-05-francisco-goya.md) — 1746–1828, ♂, 浪漫主义, 巨匠
 - [高迪 Antoni Gaudí](../artists/2026/10/2026-10-24-antoni-gaudi.md) — 1852–1926, ♂, 加泰罗尼亚现代主义, 匠人
+- [萨尔瓦多·达利 Salvador Dali](../artists/2026/12/2026-12-11-salvador-dali.md) — 1904–1989, ♂, 超现实主义, 现代
 
 ### 🇧🇪 比利时 Belgium
 
