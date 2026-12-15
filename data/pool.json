@@ -297,7 +297,7 @@
         "name_en": "Tamara de Lempicka",
         "years": "1898-1980",
         "country": "波兰",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "弗里达·卡罗",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 75
+  "total_queued": 74
 }

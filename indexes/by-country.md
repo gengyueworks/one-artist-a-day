@@ -116,6 +116,9 @@ _（待补充：蒙克、佐恩等）_
 ### 芬兰
 
 - [阿尔瓦·阿尔托 Alvar Aalto](../artists/2026/11/2026-11-21-alvar-aalto.md) — 1898–1976, ♂, 现代主义, 匠人
+### 波兰
+
+- [塔玛拉·德·蓝碧嘉 Tamara de Lempicka](../artists/2026/12/2026-12-15-tamara-de-lempicka.md) — 1898–1980, ♀, 装饰艺术运动, **她**
 ## 东亚 East Asia
 
 ### 🇯🇵 日本 Japan

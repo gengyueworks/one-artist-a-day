@@ -4001,19 +4001,64 @@
         "source": "《达利自传》"
       },
       "card_path": "artists/2026/12/2026-12-11-salvador-dali.md"
+    },
+    {
+      "date": "2026-12-15",
+      "column": "her",
+      "slug": "tamara-de-lempicka",
+      "name_zh": "塔玛拉·德·蓝碧嘉",
+      "name_en": "Tamara de Lempicka",
+      "name_native": "Tamara Łempicka",
+      "years": "1898–1980",
+      "birthplace": "波兰 华沙",
+      "country": "波兰",
+      "country_code": "PL",
+      "era": "装饰艺术运动",
+      "movements": [
+        "装饰艺术"
+      ],
+      "mediums": [
+        "油画"
+      ],
+      "gender": "f",
+      "hero_image": "",
+      "hero_caption": "《自画像：在绿色的布加迪车中》，1929",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://www.lempicka.org/",
+      "verified": false,
+      "one_liner": "她用冷峻的工业质感和金属光泽，把装饰艺术风格变成了富裕阶层的私人名片。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "波兰 华沙"
+      },
+      "key_work": {
+        "title": "自画像：在绿色的布加迪车中",
+        "year": "1929",
+        "collection": "私人收藏",
+        "detail": "看她右手戴着那只厚重的皮手套，紧紧扣住方向盘的姿势。那件灰色头盔下的眼神冷漠且疏离，完全没有女性肖像中常见的讨好，只有一种掌控机器和生活的傲慢。"
+      },
+      "fun_fact": "她为了维持名流生活，曾编造自己的出生地和贵族背景，甚至在二战期间逃亡美国时，依然坚持通过为好莱坞明星画肖像来维持高昂的社交开支。",
+      "quote": {
+        "text": "我的目标是：永不临摹。创造一种新的风格，用明亮的颜色和清晰的轮廓去描绘我所见的一切。",
+        "original": "My goal was: never copy. Create a style that was clear, with bright colors, and clean lines.",
+        "source": "Tamara de Lempicka: The Art of the Deco Era"
+      },
+      "card_path": "artists/2026/12/2026-12-15-tamara-de-lempicka.md"
     }
   ],
   "statistics": {
-    "total_artists": 85,
+    "total_artists": 86,
     "by_gender": {
       "male": 2,
       "female": 1,
       "m": 64,
-      "f": 16
+      "f": 17
     },
     "by_column": {
       "masters": 15,
-      "her": 16,
+      "her": 17,
       "east": 11,
       "overlooked": 13,
       "modern": 13,
@@ -4038,7 +4083,8 @@
       "DE": 3,
       "BE": 2,
       "SE": 2,
-      "FI": 1
+      "FI": 1,
+      "PL": 1
     },
     "artists": 7
   }
