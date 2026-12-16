@@ -446,7 +446,7 @@
         "name_en": "Tang Yin",
         "years": "1470-1524",
         "country": "中国",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "徐渭",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 74
+  "total_queued": 73
 }

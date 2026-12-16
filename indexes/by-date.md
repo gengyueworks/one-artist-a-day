@@ -19,6 +19,7 @@
 | 2026-12-10 | 🔦 遗珠 Overlooked | [约阿基姆·斯科夫加德](2026/12/2026-12-10-joakim-skovgaard.md) | `2026-12-10-joakim-skovgaard.md` |
 | 2026-12-11 | 🖥️ 现代 Modern | [萨尔瓦多·达利](2026/12/2026-12-11-salvador-dali.md) | `2026-12-11-salvador-dali.md` |
 | 2026-12-15 | 👑 她 Her | [塔玛拉·德·蓝碧嘉](2026/12/2026-12-15-tamara-de-lempicka.md) | `2026-12-15-tamara-de-lempicka.md` |
+| 2026-12-16 | 🌊 东方 East | [唐寅](2026/12/2026-12-16-tang-yin.md) | `2026-12-16-tang-yin.md` |
 
 ### 11 月
 

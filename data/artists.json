@@ -4046,20 +4046,66 @@
         "source": "Tamara de Lempicka: The Art of the Deco Era"
       },
       "card_path": "artists/2026/12/2026-12-15-tamara-de-lempicka.md"
+    },
+    {
+      "date": "2026-12-16",
+      "column": "east",
+      "slug": "tang-yin",
+      "name_zh": "唐寅",
+      "name_en": "Tang Yin",
+      "name_native": "唐寅",
+      "years": "1470–1524",
+      "birthplace": "中国 苏州",
+      "country": "中国",
+      "country_code": "CN",
+      "era": "明代",
+      "movements": [
+        "吴门画派"
+      ],
+      "mediums": [
+        "水墨画",
+        "书法"
+      ],
+      "gender": "m",
+      "hero_image": "https://www.artic.edu/artworks/40558",
+      "hero_caption": "《竹炉图》，1509",
+      "image_license": "Public Domain",
+      "image_source": "Art Institute of Chicago",
+      "image_source_url": "https://www.artic.edu/artworks/40558",
+      "verified": false,
+      "one_liner": "他是明代江南士人阶层在科场失意后，将文人雅趣转化为世俗化笔墨的巅峰代表。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "中国 苏州"
+      },
+      "key_work": {
+        "title": "竹炉图",
+        "year": "1509",
+        "collection": "芝加哥艺术博物馆",
+        "detail": "画面左下角的竹炉火光微亮，茶烟袅袅升起，体现了文人隐逸生活的核心趣味。画卷中部的松树枝干劲挺，与后方疏朗的竹林形成对比，笔触干湿浓淡相得益彰。"
+      },
+      "fun_fact": "唐寅曾刻过一枚印章，印文为『江南第一风流才子』，这枚印章常被他钤在得意的画作之上，用来回应世人对他放浪形骸的评价。",
+      "quote": {
+        "text": "别人笑我太疯癫，我笑他人看不穿。",
+        "original": "别人笑我太疯癫，我笑他人看不穿。",
+        "source": "《桃花庵歌》"
+      },
+      "card_path": "artists/2026/12/2026-12-16-tang-yin.md"
     }
   ],
   "statistics": {
-    "total_artists": 86,
+    "total_artists": 87,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 64,
+      "m": 65,
       "f": 17
     },
     "by_column": {
       "masters": 15,
       "her": 17,
-      "east": 11,
+      "east": 12,
       "overlooked": 13,
       "modern": 13,
       "makers": 15,
@@ -4071,7 +4117,7 @@
       "JP": 1,
       "FR": 17,
       "ES": 5,
-      "CN": 10,
+      "CN": 11,
       "RO": 1,
       "RU": 5,
       "GB": 3,

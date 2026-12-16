@@ -138,6 +138,7 @@ _（待补充：蒙克、佐恩等）_
 - [倪瓒 Ni Zan](../artists/2026/11/2026-11-25-ni-zan.md) — 1301–1374, ♂, 元末明初, 东方
 - [沈周 Shen Zhou](../artists/2026/12/2026-12-02-shen-zhou.md) — 1427–1509, ♂, 明代中期, 东方
 - [文徵明 Wen Zhengming](../artists/2026/12/2026-12-09-wen-zhengming.md) — 1470–1559, ♂, 明朝, 东方
+- [唐寅 Tang Yin](../artists/2026/12/2026-12-16-tang-yin.md) — 1470–1524, ♂, 明代, 东方
 
 ### 🇰🇷 韩国 Korea
 
