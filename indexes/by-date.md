@@ -20,6 +20,7 @@
 | 2026-12-11 | 🖥️ 现代 Modern | [萨尔瓦多·达利](2026/12/2026-12-11-salvador-dali.md) | `2026-12-11-salvador-dali.md` |
 | 2026-12-15 | 👑 她 Her | [塔玛拉·德·蓝碧嘉](2026/12/2026-12-15-tamara-de-lempicka.md) | `2026-12-15-tamara-de-lempicka.md` |
 | 2026-12-16 | 🌊 东方 East | [唐寅](2026/12/2026-12-16-tang-yin.md) | `2026-12-16-tang-yin.md` |
+| 2026-12-18 | 🖥️ 现代 Modern | [雷内·马格利特](2026/12/2026-12-18-rene-magritte.md) | `2026-12-18-rene-magritte.md` |
 
 ### 11 月
 

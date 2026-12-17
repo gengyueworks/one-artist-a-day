@@ -120,6 +120,7 @@ _（待补充）_
 | 莫迪利亚尼 Amedeo Modigliani | 意大利 | ♂ | 现代 | [→](../artists/2026/12/2026-12-04-amedeo-modigliani.md) |
 | 路易斯·康 Louis Kahn | 美国 | ♂ | 匠人 | [→](../artists/2026/12/2026-12-05-louis-kahn.md) |
 | 萨尔瓦多·达利 Salvador Dali | 西班牙 | ♂ | 现代 | [→](../artists/2026/12/2026-12-11-salvador-dali.md) |
+| 雷内·马格利特 Rene Magritte | 比利时 | ♂ | 现代 | [→](../artists/2026/12/2026-12-18-rene-magritte.md) |
 | 塔玛拉·德·蓝碧嘉 Tamara de Lempicka | 波兰 | ♀ | **她** | [→](../artists/2026/12/2026-12-15-tamara-de-lempicka.md) |
 | 乔治亚·欧姬芙 Georgia O'Keeffe | 美国 | ♀ | **她** | [→](../artists/2026/12/2026-12-08-georgia-okeeffe.md) |
 | 索尼娅·德劳内 Sonia Delaunay | 法国 | ♀ | **她** | [→](../artists/2026/12/2026-12-01-sonia-delaunay.md) |

@@ -842,7 +842,7 @@
         "name_en": "Rene Magritte",
         "years": "1898-1967",
         "country": "比利时",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "米罗",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 73
+  "total_queued": 72
 }

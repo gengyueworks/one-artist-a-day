@@ -4092,14 +4092,59 @@
         "source": "《桃花庵歌》"
       },
       "card_path": "artists/2026/12/2026-12-16-tang-yin.md"
+    },
+    {
+      "date": "2026-12-18",
+      "column": "modern",
+      "slug": "rene-magritte",
+      "name_zh": "雷内·马格利特",
+      "name_en": "Rene Magritte",
+      "name_native": "René Magritte",
+      "years": "1898–1967",
+      "birthplace": "比利时 莱西讷",
+      "country": "比利时",
+      "country_code": "BE",
+      "era": "超现实主义",
+      "movements": [
+        "超现实主义"
+      ],
+      "mediums": [
+        "油画"
+      ],
+      "gender": "m",
+      "hero_image": "",
+      "hero_caption": "《形象的叛逆》，1929",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://collections.lacma.org/node/239578",
+      "verified": false,
+      "one_liner": "他用最平庸的写实技法，把观众拉进逻辑崩塌的视觉陷阱。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "比利时 莱西讷"
+      },
+      "key_work": {
+        "title": "形象的叛逆",
+        "year": "1929",
+        "collection": "洛杉矶郡艺术博物馆",
+        "detail": "画面正中央是一只写实的烟斗，下方却用严谨的字体写着『这不是一只烟斗』。画作底部边缘留出的白边模拟了商业插画的质感，这种冷漠的客观性反而让观众对眼前的视觉经验产生怀疑。"
+      },
+      "fun_fact": "马格利特平日里总是穿着最普通的深色西装、戴着圆顶硬礼帽，在布鲁塞尔的家中客厅里作画，他甚至不需要专门的画室，因为他认为绘画只是思考的某种副产品。",
+      "quote": {
+        "text": "我们所看到的一切背后都有别的东西，我们总是想看被看见的东西背后隐藏着什么。",
+        "original": "Everything we see hides another thing, we always want to see what is hidden by what we see.",
+        "source": "1967年BBC纪录片采访"
+      },
+      "card_path": "artists/2026/12/2026-12-18-rene-magritte.md"
     }
   ],
   "statistics": {
-    "total_artists": 87,
+    "total_artists": 88,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 65,
+      "m": 66,
       "f": 17
     },
     "by_column": {
@@ -4107,7 +4152,7 @@
       "her": 17,
       "east": 12,
       "overlooked": 13,
-      "modern": 13,
+      "modern": 14,
       "makers": 15,
       "wildcard": 0
     },
@@ -4127,7 +4172,7 @@
       "DK": 2,
       "AT": 2,
       "DE": 3,
-      "BE": 2,
+      "BE": 3,
       "SE": 2,
       "FI": 1,
       "PL": 1

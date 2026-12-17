@@ -76,6 +76,7 @@
 
 - [詹姆斯·恩索尔 James Ensor](../artists/2026/11/2026-11-05-james-ensor.md) — 1860–1949, ♂, 表现主义先驱, 遗珠
 - [费尔南·赫诺普夫 Fernand Khnopff](../artists/2026/11/2026-11-12-fernand-khnopff.md) — 1858–1921, ♂, 19世纪末, 遗珠
+- [雷内·马格利特 Rene Magritte](../artists/2026/12/2026-12-18-rene-magritte.md) — 1898–1967, ♂, 超现实主义, 现代
 
 ### 🇷🇺 俄罗斯 Russia
 
