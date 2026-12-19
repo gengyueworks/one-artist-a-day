@@ -4137,14 +4137,62 @@
         "source": "1967年BBC纪录片采访"
       },
       "card_path": "artists/2026/12/2026-12-18-rene-magritte.md"
+    },
+    {
+      "date": "2026-12-19",
+      "column": "makers",
+      "slug": "carlo-scarpa",
+      "name_zh": "卡洛·斯卡帕",
+      "name_en": "Carlo Scarpa",
+      "name_native": "",
+      "years": "1906–1978",
+      "birthplace": "意大利 威尼斯",
+      "country": "意大利",
+      "country_code": "IT",
+      "era": "现代主义",
+      "movements": [
+        "现代主义",
+        "威尼斯学派"
+      ],
+      "mediums": [
+        "建筑",
+        "室内设计",
+        "玻璃工艺"
+      ],
+      "gender": "m",
+      "hero_image": "",
+      "hero_caption": "《布里昂墓园》，1969–1978",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://www.archdaily.com/610214/ad-classics-brion-cemetery-carlo-scarpa",
+      "verified": false,
+      "one_liner": "他是一位把建筑当作细木工活来做的匠人，让混凝土和金属在缝隙里呼吸。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "意大利 威尼斯"
+      },
+      "key_work": {
+        "title": "布里昂墓园",
+        "year": "1969–1978",
+        "collection": "意大利 圣维托",
+        "detail": "看向水池边缘那两块交错的圆形混凝土构件，它们仿佛在轻轻碰撞。池底铺设的蓝绿色马赛克在水波下产生折射，让坚硬的墓园空间显出一种流动的轻盈感。"
+      },
+      "fun_fact": "由于斯卡帕从未通过意大利的国家建筑师资格考试，他在法律上不能被称为建筑师，只能以设计师的名义执业，但这并没有影响他成为威尼斯大学著名的教授。",
+      "quote": {
+        "text": "我要人们看着我的建筑时，能感受到我为了这些细节付出的爱。",
+        "original": "",
+        "source": "据其门生回忆录"
+      },
+      "card_path": "artists/2026/12/2026-12-19-carlo-scarpa.md"
     }
   ],
   "statistics": {
-    "total_artists": 88,
+    "total_artists": 89,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 66,
+      "m": 67,
       "f": 17
     },
     "by_column": {
@@ -4153,12 +4201,12 @@
       "east": 12,
       "overlooked": 13,
       "modern": 14,
-      "makers": 15,
+      "makers": 16,
       "wildcard": 0
     },
     "by_country": {
       "NL": 7,
-      "IT": 11,
+      "IT": 12,
       "JP": 1,
       "FR": 17,
       "ES": 5,

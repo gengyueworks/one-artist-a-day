@@ -1033,7 +1033,7 @@
         "name_en": "Carlo Scarpa",
         "years": "1906-1978",
         "country": "意大利",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "纳达尔",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 72
+  "total_queued": 71
 }

@@ -29,6 +29,7 @@
 - [卡拉瓦乔 Michelangelo Merisi da Caravaggio](../artists/2026/09/2026-09-14-caravaggio.md) — 1571–1610, ♂, 巴洛克, 巨匠
 - [帕拉第奥 Andrea Palladio](../artists/2026/10/2026-10-10-andrea-palladio.md) — 1508–1580, ♂, 文艺复兴晚期, 匠人
 - [莫迪利亚尼 Amedeo Modigliani](../artists/2026/12/2026-12-04-amedeo-modigliani.md) — 1884–1920, ♂, 现代主义, 现代
+- [卡洛·斯卡帕 Carlo Scarpa](../artists/2026/12/2026-12-19-carlo-scarpa.md) — 1906–1978, ♂, 现代主义, 匠人
 - （待补充：达芬奇、米开朗基罗、拉斐尔、卡拉瓦乔、波提切利、提香等）
 
 ### 🇫🇷 法国 France
