@@ -4185,18 +4185,64 @@
         "source": "据其门生回忆录"
       },
       "card_path": "artists/2026/12/2026-12-19-carlo-scarpa.md"
+    },
+    {
+      "date": "2026-12-21",
+      "column": "masters",
+      "slug": "sandro-botticelli",
+      "name_zh": "波提切利",
+      "name_en": "Sandro Botticelli",
+      "name_native": "",
+      "years": "1445–1510",
+      "birthplace": "意大利 佛罗伦萨",
+      "country": "意大利",
+      "country_code": "IT",
+      "era": "文艺复兴早期",
+      "movements": [
+        "佛罗伦萨画派"
+      ],
+      "mediums": [
+        "蛋彩画",
+        "壁画"
+      ],
+      "gender": "m",
+      "hero_image": "https://www.artic.edu/artworks/80530",
+      "hero_caption": "《圣母子与天使》，约1475–85",
+      "image_license": "Public Domain",
+      "image_source": "Art Institute of Chicago",
+      "image_source_url": "https://www.artic.edu/artworks/80530",
+      "verified": false,
+      "one_liner": "他用忧郁的线条构建了一个既不属于现实、也不完全属于神界的诗意避难所。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "意大利 佛罗伦萨"
+      },
+      "key_work": {
+        "title": "圣母子与天使",
+        "year": "约1475–85",
+        "collection": "芝加哥艺术博物馆",
+        "detail": "请留意圣母左手轻轻托住圣婴的方式，手指修长且带有明显的拉伸感。画中天使的侧脸轮廓极其清晰，那种平滑如瓷器的皮肤质感与背景中略显阴沉的岩石形成了强烈对比。"
+      },
+      "fun_fact": "波提切利在晚年受到萨佛纳罗拉激进宗教改革的影响，传闻他曾将自己创作的许多带有世俗审美倾向的画作投入了著名的虚荣之火中烧毁。",
+      "quote": {
+        "text": "",
+        "original": "",
+        "source": ""
+      },
+      "card_path": "artists/2026/12/2026-12-21-sandro-botticelli.md"
     }
   ],
   "statistics": {
-    "total_artists": 89,
+    "total_artists": 90,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 67,
+      "m": 68,
       "f": 17
     },
     "by_column": {
-      "masters": 15,
+      "masters": 16,
       "her": 17,
       "east": 12,
       "overlooked": 13,
@@ -4206,7 +4252,7 @@
     },
     "by_country": {
       "NL": 7,
-      "IT": 12,
+      "IT": 13,
       "JP": 1,
       "FR": 17,
       "ES": 5,

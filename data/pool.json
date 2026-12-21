@@ -106,7 +106,7 @@
         "name_en": "Sandro Botticelli",
         "years": "1445-1510",
         "country": "意大利",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "提香",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 71
+  "total_queued": 70
 }

@@ -30,6 +30,7 @@
 - [帕拉第奥 Andrea Palladio](../artists/2026/10/2026-10-10-andrea-palladio.md) — 1508–1580, ♂, 文艺复兴晚期, 匠人
 - [莫迪利亚尼 Amedeo Modigliani](../artists/2026/12/2026-12-04-amedeo-modigliani.md) — 1884–1920, ♂, 现代主义, 现代
 - [卡洛·斯卡帕 Carlo Scarpa](../artists/2026/12/2026-12-19-carlo-scarpa.md) — 1906–1978, ♂, 现代主义, 匠人
+- [波提切利 Sandro Botticelli](../artists/2026/12/2026-12-21-sandro-botticelli.md) — 1445–1510, ♂, 文艺复兴早期, 巨匠
 - （待补充：达芬奇、米开朗基罗、拉斐尔、卡拉瓦乔、波提切利、提香等）
 
 ### 🇫🇷 法国 France
