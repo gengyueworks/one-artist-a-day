@@ -23,6 +23,7 @@
 | 2026-12-18 | 🖥️ 现代 Modern | [雷内·马格利特](2026/12/2026-12-18-rene-magritte.md) | `2026-12-18-rene-magritte.md` |
 | 2026-12-19 | 🛠️ 匠人 Makers | [卡洛·斯卡帕](2026/12/2026-12-19-carlo-scarpa.md) | `2026-12-19-carlo-scarpa.md` |
 | 2026-12-21 | 🎩 巨匠 Masters | [波提切利](2026/12/2026-12-21-sandro-botticelli.md) | `2026-12-21-sandro-botticelli.md` |
+| 2026-12-22 | 👑 她 Her | [弗里达·卡罗](2026/12/2026-12-22-frida-kahlo.md) | `2026-12-22-frida-kahlo.md` |
 
 ### 11 月
 

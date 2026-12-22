@@ -4231,19 +4231,65 @@
         "source": ""
       },
       "card_path": "artists/2026/12/2026-12-21-sandro-botticelli.md"
+    },
+    {
+      "date": "2026-12-22",
+      "column": "her",
+      "slug": "frida-kahlo",
+      "name_zh": "弗里达·卡罗",
+      "name_en": "Frida Kahlo",
+      "name_native": "",
+      "years": "1907–1954",
+      "birthplace": "墨西哥 墨西哥城",
+      "country": "墨西哥",
+      "country_code": "MX",
+      "era": "超现实主义 / 墨西哥现代主义",
+      "movements": [
+        "超现实主义",
+        "素朴派"
+      ],
+      "mediums": [
+        "油画"
+      ],
+      "gender": "f",
+      "hero_image": "",
+      "hero_caption": "《弗里达与迪亚哥·里维拉》，1931",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://www.sfmoma.org/artwork/98.300",
+      "verified": false,
+      "one_liner": "她将身体的病痛与墨西哥的民族身份，熔炼进了一种精准而残酷的自传式叙事中。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "墨西哥 墨西哥城"
+      },
+      "key_work": {
+        "title": "弗里达与迪亚哥·里维拉",
+        "year": "1931",
+        "collection": "旧金山现代艺术博物馆",
+        "detail": "看画面中央弗里达的手，她轻轻搭在丈夫的手腕上，而里维拉那只握着调色板的手却显得巨大且笨重。注意弗里达脚下那双传统的墨西哥皮鞋，那是她作为民族文化承载者的坚定立场。"
+      },
+      "fun_fact": "她曾因为脊椎手术佩戴石膏束身衣，随后她直接在束身衣表面画上了锤子与镰刀图案，将医疗器具变成了政治声明。",
+      "quote": {
+        "text": "我画自画像，因为我常常独处，因为我是我自己最了解的主体。",
+        "original": "I paint self-portraits because I am so often alone, because I am the person I know best.",
+        "source": "弗里达·卡罗书信与日记"
+      },
+      "card_path": "artists/2026/12/2026-12-22-frida-kahlo.md"
     }
   ],
   "statistics": {
-    "total_artists": 90,
+    "total_artists": 91,
     "by_gender": {
       "male": 2,
       "female": 1,
       "m": 68,
-      "f": 17
+      "f": 18
     },
     "by_column": {
       "masters": 16,
-      "her": 17,
+      "her": 18,
       "east": 12,
       "overlooked": 13,
       "modern": 14,
@@ -4269,7 +4315,8 @@
       "BE": 3,
       "SE": 2,
       "FI": 1,
-      "PL": 1
+      "PL": 1,
+      "MX": 1
     },
     "artists": 7
   }

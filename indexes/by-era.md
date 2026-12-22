@@ -123,6 +123,7 @@ _（待补充）_
 | 萨尔瓦多·达利 Salvador Dali | 西班牙 | ♂ | 现代 | [→](../artists/2026/12/2026-12-11-salvador-dali.md) |
 | 雷内·马格利特 Rene Magritte | 比利时 | ♂ | 现代 | [→](../artists/2026/12/2026-12-18-rene-magritte.md) |
 | 卡洛·斯卡帕 Carlo Scarpa | 意大利 | ♂ | 匠人 | [→](../artists/2026/12/2026-12-19-carlo-scarpa.md) |
+| 弗里达·卡罗 Frida Kahlo | 墨西哥 | ♀ | **她** | [→](../artists/2026/12/2026-12-22-frida-kahlo.md) |
 | 塔玛拉·德·蓝碧嘉 Tamara de Lempicka | 波兰 | ♀ | **她** | [→](../artists/2026/12/2026-12-15-tamara-de-lempicka.md) |
 | 乔治亚·欧姬芙 Georgia O'Keeffe | 美国 | ♀ | **她** | [→](../artists/2026/12/2026-12-08-georgia-okeeffe.md) |
 | 索尼娅·德劳内 Sonia Delaunay | 法国 | ♀ | **她** | [→](../artists/2026/12/2026-12-01-sonia-delaunay.md) |

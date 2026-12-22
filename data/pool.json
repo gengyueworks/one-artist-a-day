@@ -304,7 +304,7 @@
         "name_en": "Frida Kahlo",
         "years": "1907-1954",
         "country": "墨西哥",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "李·克拉斯纳",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 70
+  "total_queued": 69
 }
