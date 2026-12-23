@@ -49,6 +49,7 @@ _（待补充）_
 | 沈周 Shen Zhou | 中国 | ♂ | 东方 | [→](../artists/2026/12/2026-12-02-shen-zhou.md) |
 | 文徵明 Wen Zhengming | 中国 | ♂ | 东方 | [→](../artists/2026/12/2026-12-09-wen-zhengming.md) |
 | 唐寅 Tang Yin | 中国 | ♂ | 东方 | [→](../artists/2026/12/2026-12-16-tang-yin.md) |
+| 徐渭 Xu Wei | 中国 | ♂ | 东方 | [→](../artists/2026/12/2026-12-23-xu-wei.md) |
 | 罗莎·博纳尔 Rosa Bonheur | 法国 | ♀ | **她** | [→](../artists/2026/09/2026-09-22-rosa-bonheur.md) |
 | 拉维尼娅·丰塔纳 Lavinia Fontana | 意大利 | ♀ | **她** | [→](../artists/2026/09/2026-09-01-lavinia-fontana.md) |
 | 朱迪思·莱斯特 Judith Leyster | 荷兰 | ♀ | **她** | [→](../artists/2026/08/2026-08-25-judith-leyster.md) |

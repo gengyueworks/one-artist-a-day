@@ -4277,20 +4277,67 @@
         "source": "弗里达·卡罗书信与日记"
       },
       "card_path": "artists/2026/12/2026-12-22-frida-kahlo.md"
+    },
+    {
+      "date": "2026-12-23",
+      "column": "east",
+      "slug": "xu-wei",
+      "name_zh": "徐渭",
+      "name_en": "Xu Wei",
+      "name_native": "徐渭",
+      "years": "1521–1593",
+      "birthplace": "中国 绍兴",
+      "country": "中国",
+      "country_code": "CN",
+      "era": "明朝",
+      "movements": [
+        "大写意花鸟",
+        "狂草"
+      ],
+      "mediums": [
+        "水墨画",
+        "书法"
+      ],
+      "gender": "m",
+      "hero_image": "",
+      "hero_caption": "《杂花图卷》，约1575年",
+      "image_license": "Link Only",
+      "image_source": "Link Only",
+      "image_source_url": "https://www.dpm.org.cn/collection/paint/228399.html",
+      "verified": false,
+      "one_liner": "他将满腔愤懑化为极简的水墨泼洒，彻底撕开了文人画温文尔雅的面具。",
+      "turning_point": {
+        "year": null,
+        "event": "",
+        "location": "中国 绍兴"
+      },
+      "key_work": {
+        "title": "杂花图卷",
+        "year": "约1575年",
+        "collection": "故宫博物院",
+        "detail": "观察画面中那几朵牡丹的叶片，墨色在纸上几乎是横冲直撞的，线条不再有起承转合的规矩。花瓣周围的留白极其吝啬，墨块的浓淡干湿直接决定了物体的体积感，这种处理方式让画作产生了一种强烈的压迫感。"
+      },
+      "fun_fact": "徐渭在晚年极度穷困时，曾有过多次自杀尝试，包括用铁钉击入耳窍、用椎子刺入肾囊，但都未能成功。",
+      "quote": {
+        "text": "笔底明珠无处卖，闲抛掷在野藤中。",
+        "original": "笔底明珠无处卖，闲抛掷在野藤中。",
+        "source": "《赠陈子方》"
+      },
+      "card_path": "artists/2026/12/2026-12-23-xu-wei.md"
     }
   ],
   "statistics": {
-    "total_artists": 91,
+    "total_artists": 92,
     "by_gender": {
       "male": 2,
       "female": 1,
-      "m": 68,
+      "m": 69,
       "f": 18
     },
     "by_column": {
       "masters": 16,
       "her": 18,
-      "east": 12,
+      "east": 13,
       "overlooked": 13,
       "modern": 14,
       "makers": 16,
@@ -4302,7 +4349,7 @@
       "JP": 1,
       "FR": 17,
       "ES": 5,
-      "CN": 11,
+      "CN": 12,
       "RO": 1,
       "RU": 5,
       "GB": 3,

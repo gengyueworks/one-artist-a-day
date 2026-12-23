@@ -142,6 +142,7 @@ _（待补充：蒙克、佐恩等）_
 - [沈周 Shen Zhou](../artists/2026/12/2026-12-02-shen-zhou.md) — 1427–1509, ♂, 明代中期, 东方
 - [文徵明 Wen Zhengming](../artists/2026/12/2026-12-09-wen-zhengming.md) — 1470–1559, ♂, 明朝, 东方
 - [唐寅 Tang Yin](../artists/2026/12/2026-12-16-tang-yin.md) — 1470–1524, ♂, 明代, 东方
+- [徐渭 Xu Wei](../artists/2026/12/2026-12-23-xu-wei.md) — 1521–1593, ♂, 明朝, 东方
 
 ### 🇰🇷 韩国 Korea
 

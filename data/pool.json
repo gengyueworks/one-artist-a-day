@@ -453,7 +453,7 @@
         "name_en": "Xu Wei",
         "years": "1521-1593",
         "country": "中国",
-        "status": "queued"
+        "status": "published"
       },
       {
         "name_zh": "八大山人",
@@ -1107,5 +1107,5 @@
       }
     ]
   },
-  "total_queued": 69
+  "total_queued": 68
 }
